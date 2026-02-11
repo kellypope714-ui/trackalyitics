@@ -1,0 +1,17 @@
+{
+  "name": "TrackAlyitics",
+  "short_name": "TrackAlyt",
+  "description": "A tracker manager built by Kelly",
+  "start_url": "index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#cd4057",
+  "theme_color": "#f26b80",
+  "icons": [
+    {
+      "src": "icon.png",
+      "sizes": "1024x1024",
+      "type": "image/png"
+    }
+  ]
+}
